@@ -1,4 +1,4 @@
-# WSO2 Healthcare Solution Documentation
+# CodeIgniter
 
 This is the source documentation of WSO2 Healthcare Solution.
 
@@ -49,13 +49,13 @@ $ python get-pip.py
 **Clone the repo**
 
 ```bash
-$ git clone https://github.com/wso2/open-healthcare-docs.git
+$ git clone https://github.com/wso2/CodeIgniter.git
 ```
 
 **Install the dependencies**
 
 ```bash
-$ cd open-healthcare-docs && pip install -r requirements.txt
+$ cd CodeIgniter && pip install -r requirements.txt
 ```
 
 **Run mkdocs**
