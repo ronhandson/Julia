@@ -1,4 +1,4 @@
-# yip
+# ruboss_rails_integration
 
 This is the source documentation of WSO2 Healthcare Solution.
 
